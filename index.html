@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Joshua Morrison | Data Science Portfolio</title>
+<style>
+  :root { --bg:#0f1115; --panel:#181b22; --text:#e6e6e6; --muted:#9aa0aa; --accent:#6ee7b7; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font-family:"Courier New", Courier, monospace; line-height:1.6; }
+  nav { position:sticky; top:0; background:var(--panel); display:flex; flex-wrap:wrap;
+        gap:1.5rem; padding:1rem 2rem; border-bottom:1px solid #262a33; z-index:10; }
+  nav a { color:var(--text); text-decoration:none; }
+  nav a:hover { color:var(--accent); }
+  .dropdown { position:relative; }
+  .dropdown-content { display:none; position:absolute; top:100%; left:0; min-width:240px;
+        background:var(--panel); border:1px solid #262a33; padding:.5rem 0; }
+  .dropdown:hover .dropdown-content, .dropdown:focus-within .dropdown-content { display:block; }
+  .dropdown-content a { display:block; padding:.5rem 1rem; }
+  section { max-width:900px; margin:0 auto; padding:4rem 1.5rem; }
+  .hero h1 { font-size:2.4rem; margin:0 0 .5rem; }
+  .hero p { color:var(--muted); max-width:640px; }
+  .accent { color:var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.25rem; }
+  .card { background:var(--panel); border:1px solid #262a33; border-radius:8px; padding:1.25rem; }
+  .card h3 { margin-top:0; }
+  .card a { color:var(--accent); }
+  footer { text-align:center; padding:2rem; color:var(--muted); border-top:1px solid #262a33; }
+  footer a { color:var(--accent); margin:0 .75rem; }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="#home">Home</a>
+  <div class="dropdown">
+    <a href="#projects">Projects ▾</a>
+    <div class="dropdown-content">
+      <!-- Replace with the URL where you host the rendered HTML -->
+      <a href="all_trails_analysis.html">Mapping the Wild: Trail Ratings</a>
+    </div>
+  </div>
+  <a href="#about">About</a>
+</nav>
+
+<section id="home" class="hero">
+  <h1>Hi, I'm <span class="accent">Joshua Morrison</span>.</h1>
+  <p>Studying Actuarial Science, I combine R, Quarto, and predictive modeling to uncover drivers of business and 
+    financial performance, with the goal of solving high-stakes operational and strategic challenges.</p>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Mapping the Wild</h3>
+      <p>What actually makes a National Park trail great? Using ANCOVA with interactions and adjusted means to see what 
+        really drives trail ratings and rank the parks on a fair playing field.</p>
+      <a href="all_trails_analysis.html">Read the analysis →</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About</h2>
+  <p>
+    I'm an Actuarial Science student at Brigham Young University (Class of 2028) after graduating with High Honors from Weber State University. Along with my coursework in statistics, finance, and information systems,
+     I ranked in the top 3% of drivers at Amazon, generated $60K in sales during an internship at Fox Pest Control, and coordinated teams of 20 as a volunteer leader in Toronto.
+  </p>
+  <p>
+    <strong>Skills:</strong> R, Quarto, SQL, Tableau, Excel Automation (VBA), Database Modeling, Regression & Statistics, HTML/CSS, and GitHub.
+  </p>
+  <p>
+    Outside of school and data work, I read two business books a month and compete in Ironman triathlons.
+  </p>
+  <p><a class="accent" href="Joshua_Morrison_Resume.pdf" target="_blank" rel="noopener">Download my resume (PDF)</a></p>
+</section>
+
+<footer>
+  <a href="https://www.linkedin.com/in/joshua-morrison28/" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a>
+</footer>
+
+
+</body>
+</html>
